@@ -1,14 +1,18 @@
 ### Work in Progress
 
 ### 2.1 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
-Generic ROT registered COM
-Generic COM
-### 2.0 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
-* Integrate orpa-node-red changes as a contributed node
+* Generic ROT registered COM
+* Generic COM
+# 2.0 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
+* Integrate orpa-node-red changes as a contributed node  
 
-### 1.0 [![Generic badge](https://img.shields.io/badge/status-discussion-yellow.svg)](https://shields.io/)
-* Configuration and Monitoring Server
-### 0.9 [![Generic badge](https://img.shields.io/badge/status-discussion-yellow.svg)](https://shields.io/)
+# 1.0 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
+* Monitoring (Server)
+* Identify Management (Server)
+* Configuration Management (Server)
+### 0.10 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
+* Support REDIS messaging between components
+### 0.9 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
 * Separate deployment of runtime and editor
 ### 0.8 [![Generic badge](https://img.shields.io/badge/status-discussion-yellow.svg)](https://shields.io/)
 * Standards Compliance HIPAA, PCI-DSS 
