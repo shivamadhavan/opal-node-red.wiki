@@ -1,4 +1,4 @@
-### 0.5
+### 0.5 [![Generic badge](https://img.shields.io/badge/Status-planned-yellow.svg)](https://shields.io/)
 * SAP Gui Scripting
 * Web UI Resources (Firefox, IE, Edge)
 * Object Finder for Web (Firefox, IE, Edge)
