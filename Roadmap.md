@@ -4,7 +4,7 @@
 * Generic ROT registered COM
 * Generic COM
 # 2.0 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
-* Integrate orpa-node-red changes as a contributed node  
+* Integrate with node-red **ONLY** using contributed nodes
 
 # 1.0 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
 * Monitoring (Server)
@@ -17,7 +17,7 @@
 ### 0.8 [![Generic badge](https://img.shields.io/badge/status-discussion-yellow.svg)](https://shields.io/)
 * Standards Compliance HIPAA, PCI-DSS 
 ### 0.7 [![Generic badge](https://img.shields.io/badge/status-discussion-yellow.svg)](https://shields.io/)
-* Citrix Actions
+* Citrix Resources
 ### 0.6 [![Generic badge](https://img.shields.io/badge/status-planned-yellow.svg)](https://shields.io/)
 * MS Excel (COM)
 * MS Outlook (COM)
