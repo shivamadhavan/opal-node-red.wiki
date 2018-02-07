@@ -1,19 +1,19 @@
 ### Work in Progress
 
-### 2.1
+### 2.1 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
 Generic ROT registered COM
 Generic COM
-### 2.0 [![Generic badge](https://img.shields.io/badge/status-discussion-yellow.svg)](https://shields.io/)
+### 2.0 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
 * Integrate orpa-node-red changes as a contributed node
 
 ### 1.0 [![Generic badge](https://img.shields.io/badge/status-discussion-yellow.svg)](https://shields.io/)
 * Configuration and Monitoring Server
-### 0.9
+### 0.9 [![Generic badge](https://img.shields.io/badge/status-discussion-yellow.svg)](https://shields.io/)
 * Separate deployment of runtime and editor
 ### 0.8 [![Generic badge](https://img.shields.io/badge/status-discussion-yellow.svg)](https://shields.io/)
 * Standards Compliance HIPAA, PCI-DSS 
-### 0.7
-Citrix Actions
+### 0.7 [![Generic badge](https://img.shields.io/badge/status-discussion-yellow.svg)](https://shields.io/)
+* Citrix Actions
 ### 0.6 [![Generic badge](https://img.shields.io/badge/status-planned-yellow.svg)](https://shields.io/)
 * MS Excel (COM)
 * MS Outlook (COM)
