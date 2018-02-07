@@ -14,5 +14,5 @@
 * Web UI Resources (Chrome)
 * Reading and writing xlsx format
 * Sending and Receiving Emails
-* Database
+* Querying and Updating Database
 * Web Services REST and SOAP
