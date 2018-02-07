@@ -8,7 +8,7 @@
 
 # 1.0 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
 * Monitoring (Server)
-* Identify Management (Server)
+* Identity Management (Server)
 * Configuration Management (Server)
 ### 0.10 [![Generic badge](https://img.shields.io/badge/status-pending-yellow.svg)](https://shields.io/)
 * Support REDIS messaging between components
