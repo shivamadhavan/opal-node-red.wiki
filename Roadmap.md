@@ -22,8 +22,8 @@
 * MS Excel (COM)
 * MS Outlook (COM)
 * MS Word (COM)
-### 0.5 [![Generic badge](https://img.shields.io/badge/status-planned-yellow.svg)](https://shields.io/)
 * SAP Gui Scripting
+### 0.5 [![Generic badge](https://img.shields.io/badge/status-planned-yellow.svg)](https://shields.io/)
 * Web UI Resources (Firefox, IE, Edge)
 * Object Finder - Web (Firefox, IE, Edge)
 * Screen Recognition (Image + OCR)
